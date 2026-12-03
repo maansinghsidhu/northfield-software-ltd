@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Apps — Northfield Software Ltd</title>
-  <meta name="description" content="Mobile applications and Android software developed by NORTHFIELD SOFTWARE LTD for Google Play." />
+  <title>30 Offline Android Apps — Northfield Software Ltd</title>
+  <meta name="description" content="Explore 30 privacy-first, offline Android applications in 13 languages developed by NORTHFIELD SOFTWARE LTD for Google Play and open-source distribution." />
+  <link rel="canonical" href="https://maansinghsidhu.github.io/northfield-software-ltd/apps.html" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,19 +22,16 @@
           <span class="brand-sub">Software Ltd</span>
         </span>
       </a>
-
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html" class="nav-link">Home</a>
         <a href="apps.html" class="nav-link active" aria-current="page">Apps</a>
         <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
         <a href="contact.html" class="nav-link">About &amp; Contact</a>
       </nav>
-
       <div class="nav-badge" title="Registered in England &amp; Wales">
         <span class="status-dot" aria-hidden="true"></span>
-        <span>UK · #17612178</span>
+        <span>UK &middot; #17612178</span>
       </div>
-
       <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <line x1="4" y1="7" x2="20" y2="7" />
@@ -45,87 +43,383 @@
   </header>
 
   <main>
-    <section class="section" style="padding-bottom: 36px;">
+    <section class="section" style="padding-bottom: 28px;">
       <div class="container">
-        <div class="eyebrow">Google Play Studio Catalogue</div>
-        <h1 class="page-title">Our Applications</h1>
+        <div class="eyebrow">Google Play &amp; Open-Source Studio Catalogue</div>
+        <h1 class="page-title">30 Focused Android Apps</h1>
         <p class="lead">
-          Northfield Software Ltd develops focused, lightweight Android applications built for reliability, clarity, and user privacy.
+          Every application is built offline-first with native Kotlin &amp; Jetpack Compose, zero invasive trackers, and full localization across <strong>13 languages</strong>.
         </p>
+        <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+          <button type="button" class="btn btn-primary filter-btn" data-cluster="All" style="padding:8px 16px;font-size:0.88rem;">All</button><button type="button" class="btn btn-secondary filter-btn" data-cluster="Workshop &amp; Maker" style="padding:8px 16px;font-size:0.88rem;">Workshop &amp; Maker</button><button type="button" class="btn btn-secondary filter-btn" data-cluster="Finance &amp; Vault" style="padding:8px 16px;font-size:0.88rem;">Finance &amp; Vault</button><button type="button" class="btn btn-secondary filter-btn" data-cluster="Photo, Audio &amp; Field" style="padding:8px 16px;font-size:0.88rem;">Photo, Audio &amp; Field</button><button type="button" class="btn btn-secondary filter-btn" data-cluster="Daily Craft &amp; Life" style="padding:8px 16px;font-size:0.88rem;">Daily Craft &amp; Life</button>
+          <input id="appSearch" type="search" placeholder="Search 30 apps (e.g. woodworking, audio, debt, film)..." aria-label="Search applications"
+            style="flex:1;min-width:240px;padding:10px 16px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg-elevated);color:var(--text);font-family:var(--font-sans);font-size:0.92rem;" />
+        </div>
       </div>
     </section>
 
     <section class="section-sm">
       <div class="container">
-        <div class="app-showcase-card reveal">
-          <div class="app-icon-placeholder" aria-hidden="true">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="5 3 19 12 5 21 5 3" />
-            </svg>
-          </div>
-          <div>
-            <h2 class="section-title" style="font-size: 1.5rem; margin-bottom: 10px;">
-              Google Play Releases — Coming Soon
-            </h2>
-            <p style="margin: 0; color: var(--text-muted); max-width: 64ch;">
-              Our initial suite of Android applications is currently in development and testing. Once published on Google Play, each application will appear here with release details, support links, and its dedicated privacy disclosure.
-            </p>
-            <div class="tag-row">
-              <span class="tag">Android</span>
-              <span class="tag">Google Play</span>
-              <span class="tag">Privacy-First</span>
-              <span class="tag">UK Developed</span>
+        <div id="appsGrid" class="grid-3">
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="axlelog: car maintenance log offline car maintenance tracker, fuel &amp; service logbook. zero ads, no sign-up. daily craft &amp; life vehicle log axlelog">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Vehicle Log</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
             </div>
-          </div>
-        </div>
-
-        <!--
-          ===================================================================
-          HOW TO ADD A PUBLISHED APP CARD:
-          Copy the <article class="card card-hover"> block below into a
-          <div class="grid-2" style="margin-top: 24px;"> container and fill in
-          your app's name, description, and Google Play URL.
-
-          <article class="card card-hover">
-            <h3>App Name</h3>
-            <p>Short description of what the app does.</p>
-            <div class="btn-row" style="margin-top: 20px;">
-              <a href="https://play.google.com/store/apps/details?id=YOUR.PACKAGE.ID"
-                 class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                Get on Google Play
-              </a>
+            <h3 style="margin:4px 0 8px;">AxleLog: Car Maintenance Log</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline car maintenance tracker, fuel &amp; service logbook. Zero ads, no sign-up.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/axlelog.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/axlelog" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
             </div>
           </article>
-          ===================================================================
-        -->
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header reveal">
-          <h2 class="section-title">What Users Can Expect</h2>
-          <p class="lead">Every application published under NORTHFIELD SOFTWARE LTD adheres to three core standards.</p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card reveal">
-            <h3>Clean User Experience</h3>
-            <p>
-              Straightforward navigation, uncluttered interfaces, and thoughtful accessibility so every feature works predictably.
-            </p>
+          <article class="card card-hover app-item" data-cluster="Photo, Audio &amp; Field" data-search="chromatrue: offline color lab offline camera color detector, paint matcher &amp; color-blind helper. zero ads. photo, audio &amp; field color lab chroma-true">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Color Lab</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">ChromaTrue: Offline Color Lab</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline camera color detector, paint matcher &amp; color-blind helper. Zero ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/chroma-true.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/chroma-true" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
           </article>
-          <article class="card reveal">
-            <h3>Transparent Privacy</h3>
-            <p>
-              Clear in-app disclosures and a public <a href="privacy-policy.html" style="color: var(--accent); text-decoration: underline;">Privacy Policy</a> explaining exactly how data is handled.
-            </p>
+          <article class="card card-hover app-item" data-cluster="Workshop &amp; Maker" data-search="cratepin: offline home vault offline home inventory, qr bins, photo pinning &amp; breaker map. no ads or subs. workshop &amp; maker vinyl catalog crate-pin">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Vinyl Catalog</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">CratePin: Offline Home Vault</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline home inventory, QR bins, photo pinning &amp; breaker map. No ads or subs.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/crate-pin.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/crate-pin" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
           </article>
-          <article class="card reveal">
-            <h3>Active Support</h3>
-            <p>
-              Dedicated maintenance for Android platform updates and responsive handling of user enquiries and feedback.
-            </p>
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="crumbratio: sourdough baker offline sourdough baker&#x27;s percentage &amp; true hydration engine for artisan bread. daily craft &amp; life sourdough baking crumb-ratio">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Sourdough Baking</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">CrumbRatio: Sourdough Baker</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline sourdough baker&#x27;s percentage &amp; true hydration engine for artisan bread.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/crumb-ratio.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/crumb-ratio" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Finance &amp; Vault" data-search="debtthaw: offline debt payoff offline debt snowball &amp; avalanche calculator. zero bank login, no ads. finance &amp; vault debt payoff debt-thaw">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Debt Payoff</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">DebtThaw: Offline Debt Payoff</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline debt snowball &amp; avalanche calculator. Zero bank login, no ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/debt-thaw.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/debt-thaw" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Photo, Audio &amp; Field" data-search="decibelforge: db spl meter calibrated a/c/z decibel meter, 1/3 rta &amp; noise dosimeter. offline, no ads. photo, audio &amp; field sound meter decibel-forge">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Sound Meter</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">DecibelForge: dB SPL Meter</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Calibrated A/C/Z decibel meter, 1/3 RTA &amp; noise dosimeter. Offline, no ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/decibel-forge.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/decibel-forge" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Photo, Audio &amp; Field" data-search="fretpulse: looper, tuner &amp; bpm offline slow-downer, a-b looper, yin tuner, chord lab — zero ads, open source photo, audio &amp; field tuner &amp; metronome fret-pulse">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Tuner &amp; Metronome</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">FretPulse: Looper, Tuner &amp; BPM</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline slow-downer, A-B looper, YIN tuner, chord lab — zero ads, open source</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/fret-pulse.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/fret-pulse" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="inkform — pdf fill &amp; sign fill, sign &amp; scan paper forms offline. zero ads, zero watermarks, open source. daily craft &amp; life pdf tools inkform-pdf">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">PDF Tools</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">InkForm — PDF Fill &amp; Sign</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Fill, sign &amp; scan paper forms offline. Zero ads, zero watermarks, open source.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/inkform-pdf.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/inkform-pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="ironrack: offline gym log offline gym workout tracker, strong app alternative &amp; visual plate calculator. daily craft &amp; life strength log iron-rack">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Strength Log</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">IronRack: Offline Gym Log</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline gym workout tracker, strong app alternative &amp; visual plate calculator.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/iron-rack.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/iron-rack" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Finance &amp; Vault" data-search="keepbill: receipt &amp; warranty offline receipt, warranty &amp; serial vault with claim pdfs — zero ads or limits. finance &amp; vault receipts &amp; warranties keepbill-vault">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Receipts &amp; Warranties</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">KeepBill: Receipt &amp; Warranty</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline receipt, warranty &amp; serial vault with claim PDFs — zero ads or limits.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/keepbill-vault.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/keepbill-vault" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Workshop &amp; Maker" data-search="kerfcraft: plywood cut list offline plywood cut list optimizer, saw kerf &amp; board-foot calculator. no ads. workshop &amp; maker woodworking &amp; diy kerf-craft">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Woodworking &amp; DIY</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">KerfCraft: Plywood Cut List</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline plywood cut list optimizer, saw kerf &amp; board-foot calculator. No Ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/kerf-craft.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/kerf-craft" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Finance &amp; Vault" data-search="labelray: ingredient scanner offline ar food &amp; cosmetic scanner — zero ads, 100% on-device privacy. finance &amp; vault ingredient scanner label-ray">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Ingredient Scanner</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">LabelRay: Ingredient Scanner</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline AR food &amp; cosmetic scanner — zero ads, 100% on-device privacy.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/label-ray.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/label-ray" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="loomtag: care label scanner offline laundry care symbol scanner, stain chemistry &amp; wardrobe load checker. daily craft &amp; life laundry care loom-tag">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Laundry Care</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">LoomTag: Care Label Scanner</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline laundry care symbol scanner, stain chemistry &amp; wardrobe load checker.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/loom-tag.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/loom-tag" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="meterlens: utility meter log offline electric, gas, water &amp; solar meter tracker with ocr. no ads or accounts. daily craft &amp; life utility meters meter-lens">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Utility Meters</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">MeterLens: Utility Meter Log</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline electric, gas, water &amp; solar meter tracker with OCR. No ads or accounts.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/meter-lens.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/meter-lens" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="occludeck: image occlusion offline fsrs flashcards, diagram occlusion &amp; snap notes — zero ads, open source daily craft &amp; life visual flashcards occludeck">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Visual Flashcards</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">OccluDeck: Image Occlusion</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline FSRS flashcards, diagram occlusion &amp; snap notes — zero ads, open source</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/occludeck.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/occludeck" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Workshop &amp; Maker" data-search="ohmbench: resistor &amp; smd lab offline resistor &amp; smd decoder, ohm&#x27;s law, 555 timer &amp; pcb workbench. no ads. workshop &amp; maker electronics bench ohm-bench">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Electronics Bench</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">OhmBench: Resistor &amp; SMD Lab</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline resistor &amp; SMD decoder, Ohm&#x27;s law, 555 timer &amp; PCB workbench. No ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/ohm-bench.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/ohm-bench" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Photo, Audio &amp; Field" data-search="packstride: gear weight list backpacking gear weight calculator &amp; packing list offline. zero ads, no login. photo, audio &amp; field ultralight hiking pack-stride">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Ultralight Hiking</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">PackStride: Gear Weight List</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Backpacking gear weight calculator &amp; packing list offline. Zero ads, no login.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/pack-stride.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/pack-stride" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Workshop &amp; Maker" data-search="plumbarc: bubble level &amp; pitch precision bubble level, roof pitch, miter &amp; stair calc. 100% offline foss. workshop &amp; maker precision level plumb-arc">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Precision Level</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">PlumbArc: Bubble Level &amp; Pitch</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Precision bubble level, roof pitch, miter &amp; stair calc. 100% offline FOSS.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/plumb-arc.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/plumb-arc" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="reefgauge: aquarium log &amp; calc offline aquarium water parameter tracker, nitrogen cycle &amp; dosing calculator daily craft &amp; life reef aquarium reef-gauge">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Reef Aquarium</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">ReefGauge: Aquarium Log &amp; Calc</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline aquarium water parameter tracker, nitrogen cycle &amp; dosing calculator</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/reef-gauge.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/reef-gauge" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Finance &amp; Vault" data-search="shelfmind: pantry &amp; expiry offline pantry &amp; expiry tracker with barcode &amp; ocr scan. no ads, no sign-up. finance &amp; vault pantry inventory shelf-mind">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Pantry Inventory</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">ShelfMind: Pantry &amp; Expiry</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline pantry &amp; expiry tracker with barcode &amp; OCR scan. No ads, no sign-up.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/shelf-mind.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/shelf-mind" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Photo, Audio &amp; Field" data-search="silvergrain: film light meter offline analog film light meter, reciprocity timer &amp; roll logbook. zero ads. photo, audio &amp; field analog film silver-grain">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Analog Film</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">SilverGrain: Film Light Meter</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline analog film light meter, reciprocity timer &amp; roll logbook. Zero ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/silver-grain.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/silver-grain" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Finance &amp; Vault" data-search="snapindex: screenshot search search text offline with smart chips, receipts &amp; private vault. zero ads. finance &amp; vault screenshot vault snapindex-screenshot-vault">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Screenshot Vault</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">SnapIndex: Screenshot Search</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Search text offline with smart chips, receipts &amp; private vault. Zero ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/snapindex-screenshot-vault.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/snapindex-screenshot-vault" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Photo, Audio &amp; Field" data-search="solararc: golden hour &amp; sun offline golden hour calculator, sun &amp; moon compass, and shadow planner. no ads. photo, audio &amp; field sun tracker solar-arc">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Sun Tracker</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">SolarArc: Golden Hour &amp; Sun</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline golden hour calculator, sun &amp; moon compass, and shadow planner. No ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/solar-arc.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/solar-arc" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Finance &amp; Vault" data-search="splitledger: receipts &amp; bills offline receipt splitter &amp; bill manager — ocr, tax/tip math, &amp; zero ads. finance &amp; vault bill splitting split-ledger">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Bill Splitting</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">SplitLedger: Receipts &amp; Bills</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline receipt splitter &amp; bill manager — OCR, tax/tip math, &amp; zero ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/split-ledger.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/split-ledger" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Workshop &amp; Maker" data-search="spoolledger: filament &amp; cost offline 3d filament tracker &amp; print cost calculator. no ads, 100% private. workshop &amp; maker 3d printing spool-ledger">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">3D Printing</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">SpoolLedger: Filament &amp; Cost</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline 3D filament tracker &amp; print cost calculator. No ads, 100% private.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/spool-ledger.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/spool-ledger" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Workshop &amp; Maker" data-search="stitchtally: knit row counter precision offline knitting row counter, repeat tracker &amp; yarn stash. workshop &amp; maker fiber arts stitch-tally">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Fiber Arts</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">StitchTally: Knit Row Counter</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Precision offline knitting row counter, repeat tracker &amp; yarn stash.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/stitch-tally.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/stitch-tally" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Finance &amp; Vault" data-search="subradar: offline sub tracker track subscriptions &amp; free trials offline — no bank login, zero ads, foss. finance &amp; vault subscriptions sub-radar">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Subscriptions</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">SubRadar: Offline Sub Tracker</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Track subscriptions &amp; free trials offline — no bank login, zero ads, FOSS.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/sub-radar.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/sub-radar" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Photo, Audio &amp; Field" data-search="tapebrief: voice &amp; ai notes crash-safe offline voice to text recorder &amp; ai briefs. no ads, open source. photo, audio &amp; field voice notes tapebrief">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Voice Notes</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">TapeBrief: Voice &amp; AI Notes</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Crash-safe offline voice to text recorder &amp; AI briefs. No ads, open source.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/tapebrief.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/tapebrief" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Photo, Audio &amp; Field" data-search="veilcam: blur &amp; exif scrubber blur faces, plates, pii &amp; strip exif gps offline. open source, zero ads. photo, audio &amp; field privacy camera veil-cam">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Privacy Camera</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">VeilCam: Blur &amp; EXIF Scrubber</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Blur faces, plates, PII &amp; strip EXIF GPS offline. Open source, zero ads.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/veil-cam.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/veil-cam" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
+          </article>
+          <article class="card card-hover app-item" data-cluster="Daily Craft &amp; Life" data-search="verdantpulse: plant care &amp; lux offline houseplant watering tracker &amp; lux light meter — zero ads, zero lock-in. daily craft &amp; life plant care verdant-pulse">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="tag">Plant Care</span>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-subtle);">13 langs</span>
+            </div>
+            <h3 style="margin:4px 0 8px;">VerdantPulse: Plant Care &amp; Lux</h3>
+            <p style="margin:0 0 18px;color:var(--text-muted);font-size:0.94rem;">Offline houseplant watering tracker &amp; lux light meter — zero ads, zero lock-in.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;">
+              <a href="apps/verdant-pulse.html" class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem;">Details &amp; Download</a>
+              <a href="https://github.com/maansinghsidhu/verdant-pulse" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" style="padding:8px 14px;font-size:0.85rem;">GitHub</a>
+            </div>
           </article>
         </div>
       </div>
@@ -148,16 +442,14 @@
             Companies House No: <span class="mono">17612178</span> &middot; D-U-N-S: <span class="mono">235620162</span>
           </p>
         </div>
-
         <div>
           <h3 class="footer-heading">Navigation</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="apps.html">Apps</a></li>
+            <li><a href="apps.html">Apps (30)</a></li>
             <li><a href="contact.html">About &amp; Contact</a></li>
           </ul>
         </div>
-
         <div>
           <h3 class="footer-heading">Legal &amp; Compliance</h3>
           <ul class="footer-links">
@@ -166,14 +458,39 @@
           </ul>
         </div>
       </div>
-
       <div class="footer-bottom">
         <span>&copy; 2026 NORTHFIELD SOFTWARE LTD. All rights reserved.</span>
         <span>Registered in England &amp; Wales</span>
       </div>
     </div>
   </footer>
-
   <script src="script.js"></script>
+  <script>
+    (function() {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const search = document.getElementById('appSearch');
+      const items = document.querySelectorAll('.app-item');
+      let activeCluster = 'All';
+      function apply() {
+        const q = (search.value || '').trim().toLowerCase();
+        items.forEach(el => {
+          const matchCluster = activeCluster === 'All' || el.dataset.cluster === activeCluster;
+          const matchText = !q || el.dataset.search.includes(q);
+          el.style.display = (matchCluster && matchText) ? '' : 'none';
+        });
+      }
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCluster = btn.dataset.cluster;
+          buttons.forEach(b => {
+            b.classList.toggle('btn-primary', b === btn);
+            b.classList.toggle('btn-secondary', b !== btn);
+          });
+          apply();
+        });
+      });
+      search.addEventListener('input', apply);
+    })();
+  </script>
 </body>
 </html>

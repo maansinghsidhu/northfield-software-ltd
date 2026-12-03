@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maansinghsidhu.github.io/northfield-software-ltd/sitemap.xml
