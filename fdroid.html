@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F-Droid &amp; Open-Source APK Repository — Northfield Software Ltd</title>
+  <meta name="description" content="Official self-hosted F-Droid repository and signed GitHub Release FOSS APKs for all 30 offline-first Android apps by Northfield Software Ltd." />
+  <link rel="canonical" href="https://maansinghsidhu.github.io/northfield-software-ltd/fdroid.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Northfield Software Ltd Home">
+        <img src="favicon.svg" alt="" class="brand-mark" width="34" height="34" />
+        <span class="brand-text">
+          <span class="brand-name">NORTHFIELD</span>
+          <span class="brand-sub">Software Ltd</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="apps.html" class="nav-link">Apps</a>
+        <a href="fdroid.html" class="nav-link active" aria-current="page">F-Droid Repo</a>
+        <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
+        <a href="contact.html" class="nav-link">About &amp; Contact</a>
+      </nav>
+      <div class="nav-badge" title="Registered in England &amp; Wales">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>UK &middot; #17612178</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-bottom: 32px;">
+      <div class="container">
+        <div class="eyebrow">100% Open-Source &middot; Zero Trackers &middot; Reproducible FOSS Builds</div>
+        <h1 class="page-title">Northfield F-Droid Repository</h1>
+        <p class="lead" style="max-width:68ch;">
+          Install and auto-update all 30 offline-first Northfield Software Ltd Android apps with zero Google Play Services, zero analytics, and zero ads using F-Droid, Droid-ify, Neo Store, or Obtainium.
+        </p>
+
+        <div class="card prose" style="margin-top:28px;max-width:100%;">
+          <h2>Repository URL</h2>
+          <p class="mono" style="padding:14px 16px;background:rgba(255,255,255,0.04);border-radius:10px;border:1px solid rgba(255,255,255,0.08);word-break:break-all;">
+            https://maansinghsidhu.github.io/northfield-software-ltd/fdroid/repo
+          </p>
+          <div class="btn-row" style="margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="fdroidrepos://maansinghsidhu.github.io/northfield-software-ltd/fdroid/repo" class="btn btn-primary">Add to F-Droid / Droid-ify</a>
+            <a href="apps.html" class="btn btn-secondary">Browse All 30 Apps &amp; GitHub APKs</a>
+            <a href="https://github.com/maansinghsidhu" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub Organization</a>
+          </div>
+
+          <h2 style="margin-top:32px;">FOSS Build Guarantees</h2>
+          <ul>
+            <li><strong>Zero Proprietary SDKs</strong>: Every <code>foss</code> APK excludes Google Play Services, Firebase, Crashlytics, and advertising SDKs — verified automatically on every release via CI binary purity checks.</li>
+            <li><strong>Reproducible &amp; Auditable</strong>: Built with <code>dependenciesInfo { includeInApk = false }</code> from public Apache-2.0 / MIT source repositories on GitHub.</li>
+            <li><strong>13-Language Support</strong>: Full in-app localization across English, Arabic (RTL), German, Spanish, French, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Turkish, and Simplified Chinese.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <p>&copy; 2026 NORTHFIELD SOFTWARE LTD &middot; Registered in England &amp; Wales (#17612178)</p>
+      <p><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="apps.html">All 30 Apps</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
