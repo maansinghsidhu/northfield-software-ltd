@@ -1,0 +1,92 @@
+name: Build Self-Hosted F-Droid Repository
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *" # Daily 06:00 UTC sync from all 30 GitHub Releases
+
+permissions:
+  contents: write
+
+jobs:
+  build-fdroid-repo:
+    name: Sync 30 FOSS APKs & Publish F-Droid Repo
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout northfield-software-ltd
+        uses: actions/checkout@v4
+
+      - name: Install fdroidserver & Android build-tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fdroidserver apksigner aapt
+
+      - name: Download latest v* FOSS APKs from all 30 repos
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p fdroid/repo
+          REPOS=(
+            axlelog chroma-true crate-pin crumb-ratio debt-thaw decibel-forge
+            fret-pulse inkform-pdf iron-rack keepbill-vault kerf-craft label-ray
+            loom-tag meter-lens occludeck ohm-bench pack-stride plumb-arc
+            reef-gauge shelf-mind silver-grain snapindex-screenshot-vault solar-arc
+            split-ledger spool-ledger stitch-tally sub-radar tapebrief veil-cam verdant-pulse
+          )
+          for slug in "${REPOS[@]}"; do
+            echo "Checking maansinghsidhu/$slug..."
+            url=$(gh api "repos/maansinghsidhu/$slug/releases/latest" \
+              --jq '[.assets[] | select(.name | endswith(".apk") and (contains("foss") or (contains("play") | not)))][0].browser_download_url // ""' 2>/dev/null || true)
+            if [ -n "$url" ] && [ "$url" != "null" ]; then
+              fname="${slug}-$(basename "$url")"
+              curl -fsSL "$url" -o "fdroid/repo/$fname" || true
+              echo "  Downloaded $fname"
+            fi
+          done
+          ls -lh fdroid/repo/
+
+      - name: Initialize & update F-Droid repository index
+        env:
+          FDROID_KEYSTORE_B64: ${{ secrets.FDROID_KEYSTORE_B64 }}
+          FDROID_KEYSTORE_PASS: ${{ secrets.FDROID_KEYSTORE_PASS }}
+          FDROID_KEY_PASS: ${{ secrets.FDROID_KEY_PASS }}
+        run: |
+          cd fdroid
+          if [ ! -f config.yml ]; then
+            cat > config.yml <<'EOF'
+          repo_url: "https://maansinghsidhu.github.io/northfield-software-ltd/fdroid/repo"
+          repo_name: "Northfield Software FOSS Repo"
+          repo_icon: "icon.png"
+          repo_description: >-
+            Official F-Droid repository for Northfield Software Ltd — 30 offline-first,
+            zero-ad, open-source Android apps in 13 languages.
+          archive_older: 0
+          keystore: keystore.jks
+          repo_keyalias: northfield-fdroid
+          EOF
+          fi
+
+          if [ -n "$FDROID_KEYSTORE_B64" ]; then
+            echo "$FDROID_KEYSTORE_B64" | base64 -d > keystore.jks
+            echo "keystorepass: \"$FDROID_KEYSTORE_PASS\"" >> config.yml
+            echo "keypass: \"$FDROID_KEY_PASS\"" >> config.yml
+            fdroid update --create-metadata --use-date-from-apk
+            rm -f keystore.jks
+            sed -i '/keystorepass:/d;/keypass:/d' config.yml
+          else
+            echo "::notice::FDROID_KEYSTORE_B64 secret not set yet — skipping signed index generation. Add FDROID_KEYSTORE_B64, FDROID_KEYSTORE_PASS, and FDROID_KEY_PASS repository secrets to publish signed F-Droid indexes."
+            exit 0
+          fi
+
+      - name: Commit & publish updated F-Droid index
+        run: |
+          git config user.name "northfield-bot"
+          git config user.email "bot@northfieldsoftware.co.uk"
+          git add fdroid/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(fdroid): sync latest signed FOSS APKs & repository index"
+            git push
+          else
+            echo "No F-Droid index changes."
+          fi
