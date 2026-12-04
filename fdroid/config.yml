@@ -1,0 +1,9 @@
+repo_url: "https://maansinghsidhu.github.io/northfield-software-ltd/fdroid/repo"
+repo_name: "Northfield Software FOSS Repo"
+repo_icon: "icon.png"
+repo_description: >-
+  Official F-Droid repository for Northfield Software Ltd — 30 offline-first,
+  zero-ad, open-source Android apps in 13 languages.
+archive_older: 0
+keystore: keystore.jks
+repo_keyalias: northfield-fdroid
