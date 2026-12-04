@@ -3,16 +3,16 @@ name: Build Self-Hosted F-Droid Repository
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 6 * * *" # Daily 06:00 UTC sync from all 30 GitHub Releases
+    - cron: "0 6 * * *" # Daily 06:00 UTC sync from all 33 GitHub Releases
 
 permissions:
   contents: write
 
 jobs:
   build-fdroid-repo:
-    name: Sync 30 FOSS APKs & Publish F-Droid Repo
+    name: Sync 33 FOSS APKs & Publish Signed F-Droid Repo
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - name: Checkout northfield-software-ltd
         uses: actions/checkout@v4
@@ -20,19 +20,15 @@ jobs:
       - name: Install fdroidserver & Android build-tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fdroidserver apksigner aapt
+          sudo apt-get install -y -qq fdroidserver apksigner aapt zipalign
 
-      - name: Download latest v* FOSS APKs from all 30 repos
+      - name: Download latest v* FOSS APKs from all 33 repos
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p fdroid/repo
           REPOS=(
-            axlelog chroma-true crate-pin crumb-ratio debt-thaw decibel-forge
-            fret-pulse inkform-pdf iron-rack keepbill-vault kerf-craft label-ray
-            loom-tag meter-lens occludeck ohm-bench pack-stride plumb-arc
-            reef-gauge shelf-mind silver-grain snapindex-screenshot-vault solar-arc
-            split-ledger spool-ledger stitch-tally sub-radar tapebrief veil-cam verdant-pulse
+            axlelog chroma-true crate-pin crumb-ratio debt-thaw decibel-forge fence-planner-pro footprint fret-pulse inkform-pdf iron-rack keepbill-vault kerf-craft label-ray loom-tag meter-lens occludeck ohm-bench pack-stride plumb-arc reef-gauge shelf-mind silver-grain snapindex-screenshot-vault solar-arc split-ledger spool-ledger stitch-tally sub-radar tapebrief tile-planner-pro veil-cam verdant-pulse
           )
           for slug in "${REPOS[@]}"; do
             echo "Checking maansinghsidhu/$slug..."
@@ -46,38 +42,47 @@ jobs:
           done
           ls -lh fdroid/repo/
 
-      - name: Initialize & update F-Droid repository index
+      - name: Sign any unsigned FOSS APKs & generate signed F-Droid index
         env:
           FDROID_KEYSTORE_B64: ${{ secrets.FDROID_KEYSTORE_B64 }}
           FDROID_KEYSTORE_PASS: ${{ secrets.FDROID_KEYSTORE_PASS }}
           FDROID_KEY_PASS: ${{ secrets.FDROID_KEY_PASS }}
         run: |
+          set -euo pipefail
           cd fdroid
-          if [ ! -f config.yml ]; then
-            cat > config.yml <<'EOF'
-          repo_url: "https://maansinghsidhu.github.io/northfield-software-ltd/fdroid/repo"
-          repo_name: "Northfield Software FOSS Repo"
-          repo_icon: "icon.png"
-          repo_description: >-
-            Official F-Droid repository for Northfield Software Ltd — 30 offline-first,
-            zero-ad, open-source Android apps in 13 languages.
-          archive_older: 0
-          keystore: keystore.jks
-          repo_keyalias: northfield-fdroid
-          EOF
-          fi
-
-          if [ -n "$FDROID_KEYSTORE_B64" ]; then
-            echo "$FDROID_KEYSTORE_B64" | base64 -d > keystore.jks
-            echo "keystorepass: \"$FDROID_KEYSTORE_PASS\"" >> config.yml
-            echo "keypass: \"$FDROID_KEY_PASS\"" >> config.yml
-            fdroid update --create-metadata --use-date-from-apk
-            rm -f keystore.jks
-            sed -i '/keystorepass:/d;/keypass:/d' config.yml
-          else
-            echo "::notice::FDROID_KEYSTORE_B64 secret not set yet — skipping signed index generation. Add FDROID_KEYSTORE_B64, FDROID_KEYSTORE_PASS, and FDROID_KEY_PASS repository secrets to publish signed F-Droid indexes."
+          if [ -z "$FDROID_KEYSTORE_B64" ]; then
+            echo "::notice::FDROID_KEYSTORE_B64 secret not set — skipping signed index generation."
             exit 0
           fi
+
+          echo "$FDROID_KEYSTORE_B64" | base64 -d > keystore.jks
+          trap 'rm -f keystore.jks; sed -i "/keystorepass:/d;/keypass:/d" config.yml' EXIT
+
+          # Ensure every APK in repo/ is zipaligned and signed so fdroidserver indexes it cleanly
+          for apk in repo/*.apk; do
+            [ -f "$apk" ] || continue
+            if ! apksigner verify --print-certs "$apk" >/dev/null 2>&1; then
+              clean_name=$(echo "$apk" | sed 's/-unsigned\.apk$/-signed.apk/')
+              if [ "$clean_name" = "$apk" ]; then
+                clean_name="${apk%.apk}-signed.apk"
+              fi
+              echo "Signing unsigned FOSS APK: $apk -> $clean_name"
+              zipalign -f -p 4 "$apk" "${apk}.aligned"
+              apksigner sign \
+                --ks keystore.jks \
+                --ks-key-alias northfield-fdroid \
+                --ks-pass "pass:$FDROID_KEYSTORE_PASS" \
+                --key-pass "pass:$FDROID_KEY_PASS" \
+                --out "$clean_name" \
+                "${apk}.aligned"
+              rm -f "$apk" "${apk}.aligned" "${clean_name}.idsig"
+            fi
+          done
+
+          echo "keystorepass: \"$FDROID_KEYSTORE_PASS\"" >> config.yml
+          echo "keypass: \"$FDROID_KEY_PASS\"" >> config.yml
+          fdroid update --create-metadata --use-date-from-apk
+          ls -lh repo/index* || true
 
       - name: Commit & publish updated F-Droid index
         run: |
@@ -85,7 +90,7 @@ jobs:
           git config user.email "bot@northfieldsoftware.co.uk"
           git add fdroid/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(fdroid): sync latest signed FOSS APKs & repository index"
+            git commit -m "chore(fdroid): sync signed FOSS APKs & repository index"
             git push
           else
             echo "No F-Droid index changes."

@@ -1,0 +1,301 @@
+{
+  "apps": [
+    {
+      "id": "io.appfactory.axlelog",
+      "url": "https://github.com/maansinghsidhu/axlelog",
+      "author": "Northfield Software Ltd",
+      "name": "AxleLog: Car Maintenance Log",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"AxleLog: Car Maintenance Log\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline car maintenance tracker, fuel & service logbook. Zero ads, no sign-up.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.chromatruelab",
+      "url": "https://github.com/maansinghsidhu/chroma-true",
+      "author": "Northfield Software Ltd",
+      "name": "ChromaTrue: Offline Color Lab",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"ChromaTrue: Offline Color Lab\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline camera color detector, paint matcher & color-blind helper. Zero ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.cratepin",
+      "url": "https://github.com/maansinghsidhu/crate-pin",
+      "author": "Northfield Software Ltd",
+      "name": "CratePin: Offline Home Vault",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"CratePin: Offline Home Vault\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline home inventory, QR bins, photo pinning & breaker map. No ads or subs.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.crumbratio",
+      "url": "https://github.com/maansinghsidhu/crumb-ratio",
+      "author": "Northfield Software Ltd",
+      "name": "CrumbRatio: Sourdough Baker",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"CrumbRatio: Sourdough Baker\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline sourdough baker's percentage & true hydration engine for artisan bread.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.debtthaw",
+      "url": "https://github.com/maansinghsidhu/debt-thaw",
+      "author": "Northfield Software Ltd",
+      "name": "DebtThaw: Offline Debt Payoff",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"DebtThaw: Offline Debt Payoff\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline debt snowball & avalanche calculator. Zero bank login, no ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.decibelforge",
+      "url": "https://github.com/maansinghsidhu/decibel-forge",
+      "author": "Northfield Software Ltd",
+      "name": "DecibelForge: dB SPL Meter",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"DecibelForge: dB SPL Meter\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Calibrated A/C/Z decibel meter, 1/3 RTA & noise dosimeter. Offline, no ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "app.fenceplanner.pro",
+      "url": "https://github.com/maansinghsidhu/fence-planner-pro",
+      "author": "Northfield Software Ltd",
+      "name": "Fence Planner Pro",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"Fence Planner Pro\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Plan wood, vinyl & chain link fences, post spacing, concrete & offline costs.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "app.footprint.size",
+      "url": "https://github.com/maansinghsidhu/footprint",
+      "author": "Northfield Software Ltd",
+      "name": "Footprint: Shoe Size & Measure",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"Footprint: Shoe Size & Measure\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Convert US/UK/EU/BR/JP shoe sizes, compare 126 brands & measure feet by camera.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.fretpulse",
+      "url": "https://github.com/maansinghsidhu/fret-pulse",
+      "author": "Northfield Software Ltd",
+      "name": "FretPulse: Looper, Tuner & BPM",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"FretPulse: Looper, Tuner & BPM\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline slow-downer, A-B looper, YIN tuner, chord lab — zero ads, open source\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.inkform",
+      "url": "https://github.com/maansinghsidhu/inkform-pdf",
+      "author": "Northfield Software Ltd",
+      "name": "InkForm — PDF Fill & Sign",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"InkForm — PDF Fill & Sign\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Fill, sign & scan paper forms offline. Zero ads, zero watermarks, open source.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.ironrack",
+      "url": "https://github.com/maansinghsidhu/iron-rack",
+      "author": "Northfield Software Ltd",
+      "name": "IronRack: Offline Gym Log",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"IronRack: Offline Gym Log\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline gym workout tracker, strong app alternative & visual plate calculator.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.keepbill",
+      "url": "https://github.com/maansinghsidhu/keepbill-vault",
+      "author": "Northfield Software Ltd",
+      "name": "KeepBill: Receipt & Warranty",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"KeepBill: Receipt & Warranty\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline receipt, warranty & serial vault with claim PDFs — zero ads or limits.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.kerfcraft",
+      "url": "https://github.com/maansinghsidhu/kerf-craft",
+      "author": "Northfield Software Ltd",
+      "name": "KerfCraft: Plywood Cut List",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"KerfCraft: Plywood Cut List\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline plywood cut list optimizer, saw kerf & board-foot calculator. No Ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.labelray",
+      "url": "https://github.com/maansinghsidhu/label-ray",
+      "author": "Northfield Software Ltd",
+      "name": "LabelRay: Ingredient Scanner",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"LabelRay: Ingredient Scanner\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline AR food & cosmetic scanner — zero ads, 100% on-device privacy.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.loomtag",
+      "url": "https://github.com/maansinghsidhu/loom-tag",
+      "author": "Northfield Software Ltd",
+      "name": "LoomTag: Care Label Scanner",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"LoomTag: Care Label Scanner\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline laundry care symbol scanner, stain chemistry & wardrobe load checker.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.meterlens",
+      "url": "https://github.com/maansinghsidhu/meter-lens",
+      "author": "Northfield Software Ltd",
+      "name": "MeterLens: Utility Meter Log",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"MeterLens: Utility Meter Log\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline electric, gas, water & solar meter tracker with OCR. No ads or accounts.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.occludeck",
+      "url": "https://github.com/maansinghsidhu/occludeck",
+      "author": "Northfield Software Ltd",
+      "name": "OccluDeck: Image Occlusion",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"OccluDeck: Image Occlusion\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline FSRS flashcards, diagram occlusion & snap notes — zero ads, open source\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.ohmbench",
+      "url": "https://github.com/maansinghsidhu/ohm-bench",
+      "author": "Northfield Software Ltd",
+      "name": "OhmBench: Resistor & SMD Lab",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"OhmBench: Resistor & SMD Lab\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline resistor & SMD decoder, Ohm's law, 555 timer & PCB workbench. No ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.packstride",
+      "url": "https://github.com/maansinghsidhu/pack-stride",
+      "author": "Northfield Software Ltd",
+      "name": "PackStride: Gear Weight List",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"PackStride: Gear Weight List\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Backpacking gear weight calculator & packing list offline. Zero ads, no login.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.plumbarc",
+      "url": "https://github.com/maansinghsidhu/plumb-arc",
+      "author": "Northfield Software Ltd",
+      "name": "PlumbArc: Bubble Level & Pitch",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"PlumbArc: Bubble Level & Pitch\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Precision bubble level, roof pitch, miter & stair calc. 100% offline FOSS.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.reefgauge",
+      "url": "https://github.com/maansinghsidhu/reef-gauge",
+      "author": "Northfield Software Ltd",
+      "name": "ReefGauge: Aquarium Log & Calc",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"ReefGauge: Aquarium Log & Calc\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline aquarium water parameter tracker, nitrogen cycle & dosing calculator\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.shelfmind",
+      "url": "https://github.com/maansinghsidhu/shelf-mind",
+      "author": "Northfield Software Ltd",
+      "name": "ShelfMind: Pantry & Expiry",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"ShelfMind: Pantry & Expiry\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline pantry & expiry tracker with barcode & OCR scan. No ads, no sign-up.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.silvergrain",
+      "url": "https://github.com/maansinghsidhu/silver-grain",
+      "author": "Northfield Software Ltd",
+      "name": "SilverGrain: Film Light Meter",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"SilverGrain: Film Light Meter\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline analog film light meter, reciprocity timer & roll logbook. Zero ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.snapindex",
+      "url": "https://github.com/maansinghsidhu/snapindex-screenshot-vault",
+      "author": "Northfield Software Ltd",
+      "name": "SnapIndex: Screenshot Search",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"SnapIndex: Screenshot Search\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Search text offline with smart chips, receipts & private vault. Zero ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.solararc",
+      "url": "https://github.com/maansinghsidhu/solar-arc",
+      "author": "Northfield Software Ltd",
+      "name": "SolarArc: Golden Hour & Sun",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"SolarArc: Golden Hour & Sun\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline golden hour calculator, sun & moon compass, and shadow planner. No ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.splitledger",
+      "url": "https://github.com/maansinghsidhu/split-ledger",
+      "author": "Northfield Software Ltd",
+      "name": "SplitLedger: Receipts & Bills",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"SplitLedger: Receipts & Bills\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline receipt splitter & bill manager — OCR, tax/tip math, & zero ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.spoolledger",
+      "url": "https://github.com/maansinghsidhu/spool-ledger",
+      "author": "Northfield Software Ltd",
+      "name": "SpoolLedger: Filament & Cost",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"SpoolLedger: Filament & Cost\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline 3D filament tracker & print cost calculator. No ads, 100% private.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.stitchtally",
+      "url": "https://github.com/maansinghsidhu/stitch-tally",
+      "author": "Northfield Software Ltd",
+      "name": "StitchTally: Knit Row Counter",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"StitchTally: Knit Row Counter\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Precision offline knitting row counter, repeat tracker & yarn stash.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.subradar",
+      "url": "https://github.com/maansinghsidhu/sub-radar",
+      "author": "Northfield Software Ltd",
+      "name": "SubRadar: Offline Sub Tracker",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"SubRadar: Offline Sub Tracker\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Track subscriptions & free trials offline — no bank login, zero ads, FOSS.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.tapebrief",
+      "url": "https://github.com/maansinghsidhu/tapebrief",
+      "author": "Northfield Software Ltd",
+      "name": "TapeBrief: Voice & AI Notes",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"TapeBrief: Voice & AI Notes\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Crash-safe offline voice to text recorder & AI briefs. No ads, open source.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "app.tileplanner.pro",
+      "url": "https://github.com/maansinghsidhu/tile-planner-pro",
+      "author": "Northfield Software Ltd",
+      "name": "Tile Planner Pro",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"Tile Planner Pro\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Exact tile counts, layout plans, cut lists & material budgets for every room.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.veilcam",
+      "url": "https://github.com/maansinghsidhu/veil-cam",
+      "author": "Northfield Software Ltd",
+      "name": "VeilCam: Blur & EXIF Scrubber",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"VeilCam: Blur & EXIF Scrubber\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Blur faces, plates, PII & strip EXIF GPS offline. Open source, zero ads.\"}",
+      "overrideSource": "GitHub"
+    },
+    {
+      "id": "io.appfactory.verdantpulse",
+      "url": "https://github.com/maansinghsidhu/verdant-pulse",
+      "author": "Northfield Software Ltd",
+      "name": "VerdantPulse: Plant Care & Lux",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"dontSortReleasesList\": false, \"useLatestAssetDateAsReleaseDate\": false, \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"foss.*\\\\.apk$\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"VerdantPulse: Plant Care & Lux\", \"appAuthor\": \"Northfield Software Ltd\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"Offline houseplant watering tracker & lux light meter — zero ads, zero lock-in.\"}",
+      "overrideSource": "GitHub"
+    }
+  ]
+}

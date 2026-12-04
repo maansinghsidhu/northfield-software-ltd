@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Cloud Data Deletion — Northfield Software Ltd</title>
+  <meta name="description" content="Official Google Play account and cloud data deletion portal for all 33 Android applications published by NORTHFIELD SOFTWARE LTD." />
+  <link rel="canonical" href="https://maansinghsidhu.github.io/northfield-software-ltd/delete-account.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Northfield Software Ltd Home">
+        <img src="favicon.svg" alt="" class="brand-mark" width="34" height="34" />
+        <span class="brand-text">
+          <span class="brand-name">NORTHFIELD</span>
+          <span class="brand-sub">Software Ltd</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="apps.html" class="nav-link">Apps</a>
+        <a href="fdroid.html" class="nav-link">F-Droid Repo</a>
+        <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
+        <a href="contact.html" class="nav-link">About &amp; Contact</a>
+      </nav>
+      <div class="nav-badge" title="Registered in England &amp; Wales">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>UK &middot; #17612178</span>
+      </div>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-bottom: 32px;">
+      <div class="container">
+        <div class="eyebrow">Google Play Data Safety &amp; UK GDPR</div>
+        <h1 class="page-title">Account &amp; Cloud Data Deletion</h1>
+        <p class="lead">
+          All <strong>NORTHFIELD SOFTWARE LTD</strong> Android apps work offline without requiring an account. If you created an optional cloud sync account on Google Play, you can permanently delete your account and cloud backups instantly in-app or via request below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container policy-layout">
+        <aside class="policy-toc" aria-label="Page Contents">
+          <p class="policy-toc-title">On This Page</p>
+          <ul>
+            <li><a href="#in-app">1. Instant In-App Deletion</a></li>
+            <li><a href="#web-request">2. Post-Uninstall Request</a></li>
+            <li><a href="#scope">3. What Is Deleted vs Kept</a></li>
+            <li><a href="#foss-note">4. FOSS Editions (No Accounts)</a></li>
+            <li><a href="#apps-directory">5. Per-App Directory (33)</a></li>
+          </ul>
+        </aside>
+
+        <article class="prose">
+          <h2 id="in-app">1. Instant Self-Service In-App Deletion (Recommended)</h2>
+          <p>Every Google Play app that offers optional Cloud Sync includes an immediate, two-step account deletion flow:</p>
+          <ol>
+            <li>Open the app and navigate to <strong>Settings &rarr; Account &amp; Cloud Sync</strong>.</li>
+            <li>Tap <strong>Delete Account</strong> and review the permanent deletion warning.</li>
+            <li>Re-authenticate with Google or your password when prompted (security requirement), then confirm deletion.</li>
+          </ol>
+          <p>Deletion executes immediately: all cloud documents under <span class="mono">/users/{uid}</span> in that app&rsquo;s isolated Firestore database are purged first, followed by permanent deletion of your Firebase Auth account.</p>
+
+          <h2 id="web-request">2. Request Deletion Without the App Installed</h2>
+          <p>If you already uninstalled the app or cannot sign in, you may request permanent deletion of your cloud account and synced backups under UK GDPR:</p>
+          <div class="notice-box">
+            <strong>Submit a Deletion Request:</strong><br />
+            1. Open a private correspondence request or write to our Data Controller:<br />
+            <strong>NORTHFIELD SOFTWARE LTD</strong>, 89, QUEENS HEAD ROAD, BIRMINGHAM, B21 0QJ, United Kingdom<br />
+            <strong>Companies House No:</strong> <span class="mono">17612178</span> &middot; <strong>D-U-N-S:</strong> <span class="mono">235620162</span><br />
+            2. Include the <strong>App Name / Package ID</strong> (from the directory below) and the <strong>Google or Email address</strong> used to sign in.<br />
+            3. Verified deletion requests are completed permanently within <strong>30 days</strong> (typically within 7 business days).
+          </div>
+
+          <h2 id="scope">3. What Data Is Deleted vs Retained</h2>
+          <ul>
+            <li><strong>Permanently Deleted Immediately:</strong> Your Firebase Authentication user profile (UID, email, sign-in provider link) and all synced app records, backups, and preferences stored in that app&rsquo;s isolated Cloud Firestore database.</li>
+            <li><strong>Local On-Device Data:</strong> Deleting your cloud account does <em>not</em> erase local offline records stored on your phone unless you clear app storage or uninstall the app.</li>
+            <li><strong>Subscriptions:</strong> Deleting your account does not automatically cancel an active Google Play subscription. Manage or cancel subscriptions anytime at <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">play.google.com/store/account/subscriptions</a>.</li>
+            <li><strong>Retention:</strong> Zero personal cloud backups are retained after deletion. Minimal statutory billing records (handled by Google Play) remain subject to Google&rsquo;s retention policies.</li>
+          </ul>
+
+          <h2 id="foss-note">4. Open-Source FOSS Editions (F-Droid / Obtainium / GitHub)</h2>
+          <p>Our open-source <span class="mono">foss</span> builds distributed via our <a href="fdroid.html" style="color:var(--accent);text-decoration:underline;">F-Droid repository</a>, Obtainium, and GitHub Releases contain zero Firebase or Google Play Services and never create cloud accounts. Uninstalling the app removes all local data.</p>
+
+          <h2 id="apps-directory">5. Per-App Account Deletion Directory (33 Apps)</h2>
+          <div id="axlelog" class="notice-box" style="margin-bottom:14px;">
+            <strong>AxleLog: Car Maintenance Log</strong> (<span class="mono">io.appfactory.axlelog</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">axlelog</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">axlelog</span> and your sign-in email. &middot; <a href="apps/axlelog.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#axlelog" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="chroma-true" class="notice-box" style="margin-bottom:14px;">
+            <strong>ChromaTrue: Offline Color Lab</strong> (<span class="mono">io.appfactory.chromatruelab</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">chroma-true</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">chroma-true</span> and your sign-in email. &middot; <a href="apps/chroma-true.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#chroma-true" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="crate-pin" class="notice-box" style="margin-bottom:14px;">
+            <strong>CratePin: Offline Home Vault</strong> (<span class="mono">io.appfactory.cratepin</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">crate-pin</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">crate-pin</span> and your sign-in email. &middot; <a href="apps/crate-pin.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#crate-pin" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="crumb-ratio" class="notice-box" style="margin-bottom:14px;">
+            <strong>CrumbRatio: Sourdough Baker</strong> (<span class="mono">io.appfactory.crumbratio</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">crumb-ratio</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">crumb-ratio</span> and your sign-in email. &middot; <a href="apps/crumb-ratio.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#crumb-ratio" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="debt-thaw" class="notice-box" style="margin-bottom:14px;">
+            <strong>DebtThaw: Offline Debt Payoff</strong> (<span class="mono">io.appfactory.debtthaw</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">debt-thaw</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">debt-thaw</span> and your sign-in email. &middot; <a href="apps/debt-thaw.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#debt-thaw" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="decibel-forge" class="notice-box" style="margin-bottom:14px;">
+            <strong>DecibelForge: dB SPL Meter</strong> (<span class="mono">io.appfactory.decibelforge</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">decibel-forge</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">decibel-forge</span> and your sign-in email. &middot; <a href="apps/decibel-forge.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#decibel-forge" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="fence-planner-pro" class="notice-box" style="margin-bottom:14px;">
+            <strong>Fence Planner Pro</strong> (<span class="mono">app.fenceplanner.pro</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">fence</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">fence-planner-pro</span> and your sign-in email. &middot; <a href="apps/fence-planner-pro.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#fence-planner-pro" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="footprint" class="notice-box" style="margin-bottom:14px;">
+            <strong>Footprint: Shoe Size &amp; Measure</strong> (<span class="mono">app.footprint.size</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">footprint</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">footprint</span> and your sign-in email. &middot; <a href="apps/footprint.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#footprint" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="fret-pulse" class="notice-box" style="margin-bottom:14px;">
+            <strong>FretPulse: Looper, Tuner &amp; BPM</strong> (<span class="mono">io.appfactory.fretpulse</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">fret-pulse</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">fret-pulse</span> and your sign-in email. &middot; <a href="apps/fret-pulse.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#fret-pulse" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="inkform-pdf" class="notice-box" style="margin-bottom:14px;">
+            <strong>InkForm — PDF Fill &amp; Sign</strong> (<span class="mono">io.appfactory.inkform</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">inkform-pdf</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">inkform-pdf</span> and your sign-in email. &middot; <a href="apps/inkform-pdf.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#inkform-pdf" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="iron-rack" class="notice-box" style="margin-bottom:14px;">
+            <strong>IronRack: Offline Gym Log</strong> (<span class="mono">io.appfactory.ironrack</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">iron-rack</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">iron-rack</span> and your sign-in email. &middot; <a href="apps/iron-rack.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#iron-rack" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="keepbill-vault" class="notice-box" style="margin-bottom:14px;">
+            <strong>KeepBill: Receipt &amp; Warranty</strong> (<span class="mono">io.appfactory.keepbill</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">keepbill-vault</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">keepbill-vault</span> and your sign-in email. &middot; <a href="apps/keepbill-vault.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#keepbill-vault" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="kerf-craft" class="notice-box" style="margin-bottom:14px;">
+            <strong>KerfCraft: Plywood Cut List</strong> (<span class="mono">io.appfactory.kerfcraft</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">kerf-craft</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">kerf-craft</span> and your sign-in email. &middot; <a href="apps/kerf-craft.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#kerf-craft" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="label-ray" class="notice-box" style="margin-bottom:14px;">
+            <strong>LabelRay: Ingredient Scanner</strong> (<span class="mono">io.appfactory.labelray</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">label-ray</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">label-ray</span> and your sign-in email. &middot; <a href="apps/label-ray.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#label-ray" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="loom-tag" class="notice-box" style="margin-bottom:14px;">
+            <strong>LoomTag: Care Label Scanner</strong> (<span class="mono">io.appfactory.loomtag</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">loom-tag</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">loom-tag</span> and your sign-in email. &middot; <a href="apps/loom-tag.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#loom-tag" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="meter-lens" class="notice-box" style="margin-bottom:14px;">
+            <strong>MeterLens: Utility Meter Log</strong> (<span class="mono">io.appfactory.meterlens</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">meter-lens</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">meter-lens</span> and your sign-in email. &middot; <a href="apps/meter-lens.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#meter-lens" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="occludeck" class="notice-box" style="margin-bottom:14px;">
+            <strong>OccluDeck: Image Occlusion</strong> (<span class="mono">io.appfactory.occludeck</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">occludeck</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">occludeck</span> and your sign-in email. &middot; <a href="apps/occludeck.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#occludeck" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="ohm-bench" class="notice-box" style="margin-bottom:14px;">
+            <strong>OhmBench: Resistor &amp; SMD Lab</strong> (<span class="mono">io.appfactory.ohmbench</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">ohm-bench</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">ohm-bench</span> and your sign-in email. &middot; <a href="apps/ohm-bench.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#ohm-bench" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="pack-stride" class="notice-box" style="margin-bottom:14px;">
+            <strong>PackStride: Gear Weight List</strong> (<span class="mono">io.appfactory.packstride</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">pack-stride</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">pack-stride</span> and your sign-in email. &middot; <a href="apps/pack-stride.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#pack-stride" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="plumb-arc" class="notice-box" style="margin-bottom:14px;">
+            <strong>PlumbArc: Bubble Level &amp; Pitch</strong> (<span class="mono">io.appfactory.plumbarc</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">plumb-arc</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">plumb-arc</span> and your sign-in email. &middot; <a href="apps/plumb-arc.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#plumb-arc" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="reef-gauge" class="notice-box" style="margin-bottom:14px;">
+            <strong>ReefGauge: Aquarium Log &amp; Calc</strong> (<span class="mono">io.appfactory.reefgauge</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">reef-gauge</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">reef-gauge</span> and your sign-in email. &middot; <a href="apps/reef-gauge.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#reef-gauge" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="shelf-mind" class="notice-box" style="margin-bottom:14px;">
+            <strong>ShelfMind: Pantry &amp; Expiry</strong> (<span class="mono">io.appfactory.shelfmind</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">shelf-mind</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">shelf-mind</span> and your sign-in email. &middot; <a href="apps/shelf-mind.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#shelf-mind" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="silver-grain" class="notice-box" style="margin-bottom:14px;">
+            <strong>SilverGrain: Film Light Meter</strong> (<span class="mono">io.appfactory.silvergrain</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">silver-grain</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">silver-grain</span> and your sign-in email. &middot; <a href="apps/silver-grain.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#silver-grain" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="snapindex-screenshot-vault" class="notice-box" style="margin-bottom:14px;">
+            <strong>SnapIndex: Screenshot Search</strong> (<span class="mono">io.appfactory.snapindex</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">snapindex-screenshot-vault</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">snapindex-screenshot-vault</span> and your sign-in email. &middot; <a href="apps/snapindex-screenshot-vault.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#snapindex-screenshot-vault" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="solar-arc" class="notice-box" style="margin-bottom:14px;">
+            <strong>SolarArc: Golden Hour &amp; Sun</strong> (<span class="mono">io.appfactory.solararc</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">solar-arc</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">solar-arc</span> and your sign-in email. &middot; <a href="apps/solar-arc.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#solar-arc" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="split-ledger" class="notice-box" style="margin-bottom:14px;">
+            <strong>SplitLedger: Receipts &amp; Bills</strong> (<span class="mono">io.appfactory.splitledger</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">split-ledger</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">split-ledger</span> and your sign-in email. &middot; <a href="apps/split-ledger.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#split-ledger" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="spool-ledger" class="notice-box" style="margin-bottom:14px;">
+            <strong>SpoolLedger: Filament &amp; Cost</strong> (<span class="mono">io.appfactory.spoolledger</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">spool-ledger</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">spool-ledger</span> and your sign-in email. &middot; <a href="apps/spool-ledger.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#spool-ledger" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="stitch-tally" class="notice-box" style="margin-bottom:14px;">
+            <strong>StitchTally: Knit Row Counter</strong> (<span class="mono">io.appfactory.stitchtally</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">stitch-tally</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">stitch-tally</span> and your sign-in email. &middot; <a href="apps/stitch-tally.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#stitch-tally" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="sub-radar" class="notice-box" style="margin-bottom:14px;">
+            <strong>SubRadar: Offline Sub Tracker</strong> (<span class="mono">io.appfactory.subradar</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">sub-radar</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">sub-radar</span> and your sign-in email. &middot; <a href="apps/sub-radar.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#sub-radar" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="tapebrief" class="notice-box" style="margin-bottom:14px;">
+            <strong>TapeBrief: Voice &amp; AI Notes</strong> (<span class="mono">io.appfactory.tapebrief</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">tapebrief</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">tapebrief</span> and your sign-in email. &middot; <a href="apps/tapebrief.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#tapebrief" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="tile-planner-pro" class="notice-box" style="margin-bottom:14px;">
+            <strong>Tile Planner Pro</strong> (<span class="mono">app.tileplanner.pro</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">tile</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">tile-planner-pro</span> and your sign-in email. &middot; <a href="apps/tile-planner-pro.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#tile-planner-pro" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="veil-cam" class="notice-box" style="margin-bottom:14px;">
+            <strong>VeilCam: Blur &amp; EXIF Scrubber</strong> (<span class="mono">io.appfactory.veilcam</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">veil-cam</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">veil-cam</span> and your sign-in email. &middot; <a href="apps/veil-cam.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#veil-cam" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+          <div id="verdant-pulse" class="notice-box" style="margin-bottom:14px;">
+            <strong>VerdantPulse: Plant Care &amp; Lux</strong> (<span class="mono">io.appfactory.verdantpulse</span>)<br />
+            <span style="color:var(--text-muted);">Isolated cloud workspace: <span class="mono">verdant-pulse</span>. Delete directly inside the app via <strong>Settings &rarr; Account &rarr; Delete Account</strong>, or request deletion by quoting app slug <span class="mono">verdant-pulse</span> and your sign-in email. &middot; <a href="apps/verdant-pulse.html" style="color:var(--accent);text-decoration:underline;">App Page</a> &middot; <a href="privacy-policy.html#verdant-pulse" style="color:var(--accent);text-decoration:underline;">Privacy Disclosure</a></span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <img src="favicon.svg" alt="" class="brand-mark" width="32" height="32" />
+            <span class="brand-text">
+              <span class="brand-name">NORTHFIELD SOFTWARE LTD</span>
+              <span class="brand-sub">United Kingdom</span>
+            </span>
+          </a>
+          <p class="footer-legal">
+            89, QUEENS HEAD ROAD, BIRMINGHAM, B21 0QJ, United Kingdom<br />
+            Companies House No: <span class="mono">17612178</span> &middot; D-U-N-S: <span class="mono">235620162</span>
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Distribution</h3>
+          <ul class="footer-links">
+            <li><a href="apps.html">All 33 Apps</a></li>
+            <li><a href="fdroid.html">F-Droid &amp; Obtainium</a></li>
+            <li><a href="obtainium.json">obtainium.json</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Legal &amp; Compliance</h3>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="delete-account.html">Account Deletion</a></li>
+            <li><a href="contact.html#company-details">Company Verification</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NORTHFIELD SOFTWARE LTD. All rights reserved.</span>
+        <span>Registered in England &amp; Wales</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
