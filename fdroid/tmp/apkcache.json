@@ -1,0 +1,1579 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "axlelog-app-foss-release-signed.apk": {
+    "hash": "c1e8e62b467447b783f5e76c798cbd1ea8a170725d796e759394a6fbbb394159",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.axlelog.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.axlelog",
+    "versionCode": 10000,
+    "name": "AxleLog",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 5023678,
+    "apkName": "axlelog-app-foss-release-signed.apk",
+    "added": 1796416539.136342
+  },
+  "chroma-true-app-foss-release-signed.apk": {
+    "hash": "853326fb0ab0cbaf8dca763158dbf25ab3dbbb014741f76884589098154c1d09",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.chromatruelab.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.chromatruelab",
+    "versionCode": 10000,
+    "name": "ChromaTrue",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 27179284,
+    "apkName": "chroma-true-app-foss-release-signed.apk",
+    "added": 1796416540.334346
+  },
+  "crate-pin-app-foss-release-signed.apk": {
+    "hash": "fc235105a2c621a2ce049ba90a21b9fc28413e6f6998b33952a8a3b24e2d1cd6",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.cratepin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.cratepin",
+    "versionCode": 10000,
+    "name": "CratePin",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 37764271,
+    "apkName": "crate-pin-app-foss-release-signed.apk",
+    "added": 1796416541.634351
+  },
+  "crumb-ratio-app-foss-release-signed.apk": {
+    "hash": "5158f06eb3f4f420d5ec88afe0c45720a7379418917dcd749b394c023c7fc48d",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.crumbratio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.crumbratio",
+    "versionCode": 10000,
+    "name": "CrumbRatio",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3352628,
+    "apkName": "crumb-ratio-app-foss-release-signed.apk",
+    "added": 1796416542.732355
+  },
+  "debt-thaw-app-foss-release-signed.apk": {
+    "hash": "dc0d2cee766e99a6c7e42ddd84844ae56d11d3c4f97d791d2d212e92e19c8e25",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.debtthaw.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.debtthaw",
+    "versionCode": 10000,
+    "name": "DebtThaw",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3319636,
+    "apkName": "debt-thaw-app-foss-release-signed.apk",
+    "added": 1796416543.756359
+  },
+  "decibel-forge-app-foss-release-signed.apk": {
+    "hash": "c5a3d06b3e30c28a47ffd97115e54b4e8758a60e542402b8625235c631e9bd14",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.RECORD_AUDIO",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "io.appfactory.decibelforge.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.decibelforge",
+    "versionCode": 10000,
+    "name": "DecibelForge",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 2779022,
+    "apkName": "decibel-forge-app-foss-release-signed.apk",
+    "added": 1796416544.792363
+  },
+  "fret-pulse-app-foss-release-signed.apk": {
+    "hash": "3b80a622ded634de7a27fd4a1e59a94d1f228441bf33e450c0ae954571c2b095",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.RECORD_AUDIO",
+        null
+      ],
+      [
+        "android.permission.VIBRATE",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "io.appfactory.fretpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.fretpulse",
+    "versionCode": 10000,
+    "name": "FretPulse",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 2996535,
+    "apkName": "fret-pulse-app-foss-release-signed.apk",
+    "added": 1796416545.828367
+  },
+  "inkform-pdf-app-foss-release-signed.apk": {
+    "hash": "26d9b0bb478a8196f704cc9d40da9c83262322f009f53ff0e0c7dfdb09f66a8e",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.USE_BIOMETRIC",
+        null
+      ],
+      [
+        "android.permission.USE_FINGERPRINT",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.inkform.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.inkform",
+    "versionCode": 10000,
+    "name": "InkForm",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 37973134,
+    "apkName": "inkform-pdf-app-foss-release-signed.apk",
+    "added": 1796416547.056371
+  },
+  "iron-rack-app-foss-release-signed.apk": {
+    "hash": "693f28cdfdd97d42d1941c31127c00b9a363140137c21bfafc57b3f52f90f989",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.ironrack.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.ironrack",
+    "versionCode": 10000,
+    "name": "IronRack",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3774796,
+    "apkName": "iron-rack-app-foss-release-signed.apk",
+    "added": 1796416548.155375
+  },
+  "keepbill-vault-app-foss-release-signed.apk": {
+    "hash": "3c4883190a1b79e664a920dddaca3ba508a7907092e1c05816a7a770a4f2f561",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.keepbill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.keepbill",
+    "versionCode": 10000,
+    "name": "KeepBill",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 4819051,
+    "apkName": "keepbill-vault-app-foss-release-signed.apk",
+    "added": 1796416549.25138
+  },
+  "kerf-craft-app-foss-release-signed.apk": {
+    "hash": "d35a0c28b47092c0de9266e1a5fcf19e4440366032a6c1b95fb9a77a84bc7dcc",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.kerfcraft.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.kerfcraft",
+    "versionCode": 10000,
+    "name": "KerfCraft",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3521070,
+    "apkName": "kerf-craft-app-foss-release-signed.apk",
+    "added": 1796416550.291384
+  },
+  "label-ray-app-foss-release-signed.apk": {
+    "hash": "8b47e016dca0ff37a6576d7dc6013ba84a849bb812f41a89f69c032e781af853",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "io.appfactory.labelray.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.labelray",
+    "versionCode": 10000,
+    "name": "LabelRay",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 36837149,
+    "apkName": "label-ray-app-foss-release-signed.apk",
+    "added": 1796416551.458388
+  },
+  "loom-tag-app-foss-release-signed.apk": {
+    "hash": "cb014a7dff53f0d028c65fcbbb849a3deb83705b963dca8d33380d729e503b06",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.loomtag.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.loomtag",
+    "versionCode": 10000,
+    "name": "LoomTag",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 37100662,
+    "apkName": "loom-tag-app-foss-release-signed.apk",
+    "added": 1796416552.744393
+  },
+  "meter-lens-app-foss-release-signed.apk": {
+    "hash": "2e0cb7a4724aae0b7d6b8902a37b2899d199ee2ff2689e7bd3eeaa4a091846e7",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.meterlens.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.meterlens",
+    "versionCode": 10000,
+    "name": "MeterLens",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 4351933,
+    "apkName": "meter-lens-app-foss-release-signed.apk",
+    "added": 1796416553.895397
+  },
+  "occludeck-app-foss-release-signed.apk": {
+    "hash": "24cfe72ad64dd4e092f8e5d7326866838014421f1abd6c3fbd33748a7d48f3aa",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.RECORD_AUDIO",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.occludeck.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.occludeck",
+    "versionCode": 10000,
+    "name": "OccluDeck",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 37497695,
+    "apkName": "occludeck-app-foss-release-signed.apk",
+    "added": 1796416555.135402
+  },
+  "ohm-bench-app-foss-release-signed.apk": {
+    "hash": "5dcdf9ba4fb7cf630ad05b4d2319c54c12cdb921386738087f649e46eb129b53",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.ohmbench.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.ohmbench",
+    "versionCode": 10000,
+    "name": "OhmBench",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3459349,
+    "apkName": "ohm-bench-app-foss-release-signed.apk",
+    "added": 1796416556.214406
+  },
+  "pack-stride-app-foss-release-signed.apk": {
+    "hash": "359f71c70715fad6df094b76d31f3d3c9d4597231ef261ce337978e28390f024",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.packstride.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.packstride",
+    "versionCode": 10000,
+    "name": "PackStride",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 2897412,
+    "apkName": "pack-stride-app-foss-release-signed.apk",
+    "added": 1796416557.27841
+  },
+  "plumb-arc-app-foss-release-signed.apk": {
+    "hash": "7b4f03798947b3365048497c4c90d07cef9a7e4a64a902c0e1f75333b47d710f",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.plumbarc.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.plumbarc",
+    "versionCode": 10000,
+    "name": "PlumbArc",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3340509,
+    "apkName": "plumb-arc-app-foss-release-signed.apk",
+    "added": 1796416558.288414
+  },
+  "reef-gauge-app-foss-release-signed.apk": {
+    "hash": "70a70c2b435fc0694c1186fc27e2a35b29637f29914f948691fa85a9ca187199",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.reefgauge.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.reefgauge",
+    "versionCode": 10000,
+    "name": "ReefGauge",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3319806,
+    "apkName": "reef-gauge-app-foss-release-signed.apk",
+    "added": 1796416559.347418
+  },
+  "shelf-mind-app-foss-release-signed.apk": {
+    "hash": "7cfb5b9e7d4b4dda4df9ebe1f222010b2d1887280100d2e5a598e6e9242cb80f",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.shelfmind.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.shelfmind",
+    "versionCode": 10000,
+    "name": "ShelfMind",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 37276520,
+    "apkName": "shelf-mind-app-foss-release-signed.apk",
+    "added": 1796416560.592423
+  },
+  "silver-grain-app-foss-release-signed.apk": {
+    "hash": "328f8b8f1d6b1e963149a638433a9c4dddcacc767b4f37472e106c7e79610abf",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.silvergrain.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.silvergrain",
+    "versionCode": 10000,
+    "name": "SilverGrain",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3303588,
+    "apkName": "silver-grain-app-foss-release-signed.apk",
+    "added": 1796416561.714427
+  },
+  "snapindex-screenshot-vault-app-foss-release-signed.apk": {
+    "hash": "89d39563e716595a81ccb7f0e52da3bfe2c2f9c457d42d09ced80d36c85d7425",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.READ_MEDIA_IMAGES",
+        null
+      ],
+      [
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        null
+      ],
+      [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        32
+      ],
+      [
+        "android.permission.USE_BIOMETRIC",
+        null
+      ],
+      [
+        "android.permission.USE_FINGERPRINT",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.snapindex.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.snapindex",
+    "versionCode": 10000,
+    "name": "SnapIndex",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 37582485,
+    "apkName": "snapindex-screenshot-vault-app-foss-release-signed.apk",
+    "added": 1796416562.986432
+  },
+  "solar-arc-app-foss-release-signed.apk": {
+    "hash": "e9caa8a8a4833787d35822abb90c6bf33d3f994cb647a9f098bc9640e65f4043",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        null
+      ],
+      [
+        "android.permission.ACCESS_FINE_LOCATION",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.solararc.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.solararc",
+    "versionCode": 10000,
+    "name": "SolarArc",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 4814536,
+    "apkName": "solar-arc-app-foss-release-signed.apk",
+    "added": 1796416564.110436
+  },
+  "split-ledger-app-foss-release-signed.apk": {
+    "hash": "8b33f57315d040f102b2d56ab8dfd518b622039deca5b9e3df941c12f5bfab73",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.splitledger.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.splitledger",
+    "versionCode": 10000,
+    "name": "SplitLedger",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 4618061,
+    "apkName": "split-ledger-app-foss-release-signed.apk",
+    "added": 1796416565.21744
+  },
+  "spool-ledger-app-foss-release-signed.apk": {
+    "hash": "22e1c01ead080fef81994d0f0bcec97a317567573d18731bdd9f22888b2a0b8b",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.spoolledger.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.spoolledger",
+    "versionCode": 10000,
+    "name": "SpoolLedger",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3586044,
+    "apkName": "spool-ledger-app-foss-release-signed.apk",
+    "added": 1796416566.311444
+  },
+  "stitch-tally-app-foss-release-signed.apk": {
+    "hash": "e4af1a43a30dd7a30207e80bdd4bd0de2782f7078dd3607bf58ddd0933f7ac30",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.stitchtally.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.stitchtally",
+    "versionCode": 10000,
+    "name": "StitchTally",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3615408,
+    "apkName": "stitch-tally-app-foss-release-signed.apk",
+    "added": 1796416567.376448
+  },
+  "sub-radar-app-foss-release-signed.apk": {
+    "hash": "f8ae7946456484ee8513db0a89d96f696c5d49f6163a1d1be9f6a9d39dad57bb",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.subradar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.subradar",
+    "versionCode": 10000,
+    "name": "SubRadar",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 2918061,
+    "apkName": "sub-radar-app-foss-release-signed.apk",
+    "added": 1796416568.421452
+  },
+  "tapebrief-app-foss-release-signed.apk": {
+    "hash": "4aab9f32f3ee2a43afd702d63a5e546903e740b1128fc2f1113be4c1e0a5a323",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.RECORD_AUDIO",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "io.appfactory.tapebrief.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.tapebrief",
+    "versionCode": 10000,
+    "name": "TapeBrief",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi",
+      "armeabi-v7a",
+      "mips",
+      "mips64",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 41418124,
+    "apkName": "tapebrief-app-foss-release-signed.apk",
+    "added": 1796416569.634457
+  },
+  "veil-cam-app-foss-release-signed.apk": {
+    "hash": "129589361eb49420f1e14bc6a33ee981b61d8ccf1cfcdf8081dea52ffe882c2c",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        28
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.veilcam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ],
+      [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        28
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.veilcam",
+    "versionCode": 10000,
+    "name": "VeilCam",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 36433827,
+    "apkName": "veil-cam-app-foss-release-signed.apk",
+    "added": 1796416570.919461
+  },
+  "verdant-pulse-app-foss-release-signed.apk": {
+    "hash": "f7da624492d03002f46f9de7456320772e0cd56a6c119f20ebf9eb62efa2567d",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "io.appfactory.verdantpulse.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "io.appfactory.verdantpulse",
+    "versionCode": 10000,
+    "name": "VerdantPulse",
+    "versionName": "1.0.0",
+    "minSdkVersion": 26,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 2836045,
+    "apkName": "verdant-pulse-app-foss-release-signed.apk",
+    "added": 1796416572.009466
+  }
+}
