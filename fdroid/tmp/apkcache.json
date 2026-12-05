@@ -51,7 +51,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 5023678,
     "apkName": "axlelog-app-foss-release-signed.apk",
-    "added": 1796416539.136342
+    "added": 1796416539.0
   },
   "chroma-true-app-foss-release-signed.apk": {
     "hash": "853326fb0ab0cbaf8dca763158dbf25ab3dbbb014741f76884589098154c1d09",
@@ -103,7 +103,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 27179284,
     "apkName": "chroma-true-app-foss-release-signed.apk",
-    "added": 1796416540.334346
+    "added": 1796416540.0
   },
   "crate-pin-app-foss-release-signed.apk": {
     "hash": "fc235105a2c621a2ce049ba90a21b9fc28413e6f6998b33952a8a3b24e2d1cd6",
@@ -151,7 +151,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 37764271,
     "apkName": "crate-pin-app-foss-release-signed.apk",
-    "added": 1796416541.634351
+    "added": 1796416541.0
   },
   "crumb-ratio-app-foss-release-signed.apk": {
     "hash": "5158f06eb3f4f420d5ec88afe0c45720a7379418917dcd749b394c023c7fc48d",
@@ -203,7 +203,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3352628,
     "apkName": "crumb-ratio-app-foss-release-signed.apk",
-    "added": 1796416542.732355
+    "added": 1796416542.0
   },
   "debt-thaw-app-foss-release-signed.apk": {
     "hash": "dc0d2cee766e99a6c7e42ddd84844ae56d11d3c4f97d791d2d212e92e19c8e25",
@@ -251,7 +251,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3319636,
     "apkName": "debt-thaw-app-foss-release-signed.apk",
-    "added": 1796416543.756359
+    "added": 1796416543.0
   },
   "decibel-forge-app-foss-release-signed.apk": {
     "hash": "c5a3d06b3e30c28a47ffd97115e54b4e8758a60e542402b8625235c631e9bd14",
@@ -311,7 +311,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 2779022,
     "apkName": "decibel-forge-app-foss-release-signed.apk",
-    "added": 1796416544.792363
+    "added": 1796416544.0
   },
   "fret-pulse-app-foss-release-signed.apk": {
     "hash": "3b80a622ded634de7a27fd4a1e59a94d1f228441bf33e450c0ae954571c2b095",
@@ -371,7 +371,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 2996535,
     "apkName": "fret-pulse-app-foss-release-signed.apk",
-    "added": 1796416545.828367
+    "added": 1796416545.0
   },
   "inkform-pdf-app-foss-release-signed.apk": {
     "hash": "26d9b0bb478a8196f704cc9d40da9c83262322f009f53ff0e0c7dfdb09f66a8e",
@@ -431,7 +431,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 37973134,
     "apkName": "inkform-pdf-app-foss-release-signed.apk",
-    "added": 1796416547.056371
+    "added": 1796416547.0
   },
   "iron-rack-app-foss-release-signed.apk": {
     "hash": "693f28cdfdd97d42d1941c31127c00b9a363140137c21bfafc57b3f52f90f989",
@@ -483,7 +483,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3774796,
     "apkName": "iron-rack-app-foss-release-signed.apk",
-    "added": 1796416548.155375
+    "added": 1796416548.0
   },
   "keepbill-vault-app-foss-release-signed.apk": {
     "hash": "3c4883190a1b79e664a920dddaca3ba508a7907092e1c05816a7a770a4f2f561",
@@ -539,7 +539,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 4819051,
     "apkName": "keepbill-vault-app-foss-release-signed.apk",
-    "added": 1796416549.25138
+    "added": 1796416549.0
   },
   "kerf-craft-app-foss-release-signed.apk": {
     "hash": "d35a0c28b47092c0de9266e1a5fcf19e4440366032a6c1b95fb9a77a84bc7dcc",
@@ -587,7 +587,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3521070,
     "apkName": "kerf-craft-app-foss-release-signed.apk",
-    "added": 1796416550.291384
+    "added": 1796416550.0
   },
   "label-ray-app-foss-release-signed.apk": {
     "hash": "8b47e016dca0ff37a6576d7dc6013ba84a849bb812f41a89f69c032e781af853",
@@ -623,7 +623,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 36837149,
     "apkName": "label-ray-app-foss-release-signed.apk",
-    "added": 1796416551.458388
+    "added": 1796416551.0
   },
   "loom-tag-app-foss-release-signed.apk": {
     "hash": "cb014a7dff53f0d028c65fcbbb849a3deb83705b963dca8d33380d729e503b06",
@@ -675,7 +675,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 37100662,
     "apkName": "loom-tag-app-foss-release-signed.apk",
-    "added": 1796416552.744393
+    "added": 1796416552.0
   },
   "meter-lens-app-foss-release-signed.apk": {
     "hash": "2e0cb7a4724aae0b7d6b8902a37b2899d199ee2ff2689e7bd3eeaa4a091846e7",
@@ -727,7 +727,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 4351933,
     "apkName": "meter-lens-app-foss-release-signed.apk",
-    "added": 1796416553.895397
+    "added": 1796416553.0
   },
   "occludeck-app-foss-release-signed.apk": {
     "hash": "24cfe72ad64dd4e092f8e5d7326866838014421f1abd6c3fbd33748a7d48f3aa",
@@ -783,7 +783,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 37497695,
     "apkName": "occludeck-app-foss-release-signed.apk",
-    "added": 1796416555.135402
+    "added": 1796416555.0
   },
   "ohm-bench-app-foss-release-signed.apk": {
     "hash": "5dcdf9ba4fb7cf630ad05b4d2319c54c12cdb921386738087f649e46eb129b53",
@@ -831,7 +831,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3459349,
     "apkName": "ohm-bench-app-foss-release-signed.apk",
-    "added": 1796416556.214406
+    "added": 1796416556.0
   },
   "pack-stride-app-foss-release-signed.apk": {
     "hash": "359f71c70715fad6df094b76d31f3d3c9d4597231ef261ce337978e28390f024",
@@ -879,7 +879,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 2897412,
     "apkName": "pack-stride-app-foss-release-signed.apk",
-    "added": 1796416557.27841
+    "added": 1796416557.0
   },
   "plumb-arc-app-foss-release-signed.apk": {
     "hash": "7b4f03798947b3365048497c4c90d07cef9a7e4a64a902c0e1f75333b47d710f",
@@ -927,7 +927,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3340509,
     "apkName": "plumb-arc-app-foss-release-signed.apk",
-    "added": 1796416558.288414
+    "added": 1796416558.0
   },
   "reef-gauge-app-foss-release-signed.apk": {
     "hash": "70a70c2b435fc0694c1186fc27e2a35b29637f29914f948691fa85a9ca187199",
@@ -979,7 +979,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3319806,
     "apkName": "reef-gauge-app-foss-release-signed.apk",
-    "added": 1796416559.347418
+    "added": 1796416559.0
   },
   "shelf-mind-app-foss-release-signed.apk": {
     "hash": "7cfb5b9e7d4b4dda4df9ebe1f222010b2d1887280100d2e5a598e6e9242cb80f",
@@ -1031,7 +1031,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 37276520,
     "apkName": "shelf-mind-app-foss-release-signed.apk",
-    "added": 1796416560.592423
+    "added": 1796416560.0
   },
   "silver-grain-app-foss-release-signed.apk": {
     "hash": "328f8b8f1d6b1e963149a638433a9c4dddcacc767b4f37472e106c7e79610abf",
@@ -1079,7 +1079,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3303588,
     "apkName": "silver-grain-app-foss-release-signed.apk",
-    "added": 1796416561.714427
+    "added": 1796416561.0
   },
   "snapindex-screenshot-vault-app-foss-release-signed.apk": {
     "hash": "89d39563e716595a81ccb7f0e52da3bfe2c2f9c457d42d09ced80d36c85d7425",
@@ -1143,7 +1143,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 37582485,
     "apkName": "snapindex-screenshot-vault-app-foss-release-signed.apk",
-    "added": 1796416562.986432
+    "added": 1796416562.0
   },
   "solar-arc-app-foss-release-signed.apk": {
     "hash": "e9caa8a8a4833787d35822abb90c6bf33d3f994cb647a9f098bc9640e65f4043",
@@ -1207,7 +1207,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 4814536,
     "apkName": "solar-arc-app-foss-release-signed.apk",
-    "added": 1796416564.110436
+    "added": 1796416564.0
   },
   "split-ledger-app-foss-release-signed.apk": {
     "hash": "8b33f57315d040f102b2d56ab8dfd518b622039deca5b9e3df941c12f5bfab73",
@@ -1255,7 +1255,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 4618061,
     "apkName": "split-ledger-app-foss-release-signed.apk",
-    "added": 1796416565.21744
+    "added": 1796416565.0
   },
   "spool-ledger-app-foss-release-signed.apk": {
     "hash": "22e1c01ead080fef81994d0f0bcec97a317567573d18731bdd9f22888b2a0b8b",
@@ -1303,7 +1303,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3586044,
     "apkName": "spool-ledger-app-foss-release-signed.apk",
-    "added": 1796416566.311444
+    "added": 1796416566.0
   },
   "stitch-tally-app-foss-release-signed.apk": {
     "hash": "e4af1a43a30dd7a30207e80bdd4bd0de2782f7078dd3607bf58ddd0933f7ac30",
@@ -1351,7 +1351,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 3615408,
     "apkName": "stitch-tally-app-foss-release-signed.apk",
-    "added": 1796416567.376448
+    "added": 1796416567.0
   },
   "sub-radar-app-foss-release-signed.apk": {
     "hash": "f8ae7946456484ee8513db0a89d96f696c5d49f6163a1d1be9f6a9d39dad57bb",
@@ -1403,7 +1403,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 2918061,
     "apkName": "sub-radar-app-foss-release-signed.apk",
-    "added": 1796416568.421452
+    "added": 1796416568.0
   },
   "tapebrief-app-foss-release-signed.apk": {
     "hash": "4aab9f32f3ee2a43afd702d63a5e546903e740b1128fc2f1113be4c1e0a5a323",
@@ -1474,7 +1474,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 41418124,
     "apkName": "tapebrief-app-foss-release-signed.apk",
-    "added": 1796416569.634457
+    "added": 1796416569.0
   },
   "veil-cam-app-foss-release-signed.apk": {
     "hash": "129589361eb49420f1e14bc6a33ee981b61d8ccf1cfcdf8081dea52ffe882c2c",
@@ -1526,7 +1526,7 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 36433827,
     "apkName": "veil-cam-app-foss-release-signed.apk",
-    "added": 1796416570.919461
+    "added": 1796416570.0
   },
   "verdant-pulse-app-foss-release-signed.apk": {
     "hash": "f7da624492d03002f46f9de7456320772e0cd56a6c119f20ebf9eb62efa2567d",
@@ -1574,6 +1574,96 @@
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
     "size": 2836045,
     "apkName": "verdant-pulse-app-foss-release-signed.apk",
-    "added": 1796416572.009466
+    "added": 1796416572.0
+  },
+  "fence-planner-pro-app-foss-release-signed.apk": {
+    "hash": "28c1cd883c670313a3bd8ff1374663dc3224a6011f232c969c4d80196813ef2f",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "app.fenceplanner.pro.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "app.fenceplanner.pro",
+    "versionCode": 1,
+    "name": "Fence Planner",
+    "versionName": "1.0.0",
+    "minSdkVersion": 23,
+    "targetSdkVersion": 35,
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 1554670,
+    "apkName": "fence-planner-pro-app-foss-release-signed.apk",
+    "added": 1796444035.217168
+  },
+  "footprint-app-foss-release-signed.apk": {
+    "hash": "78b2a8afedfd91927313fa759e08889365824a70f94981b5c90e7f842bc0da89",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "app.footprint.size.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "app.footprint.size",
+    "versionCode": 1,
+    "name": "Footprint",
+    "versionName": "1.0",
+    "minSdkVersion": 23,
+    "targetSdkVersion": 35,
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 3527000,
+    "apkName": "footprint-app-foss-release-signed.apk",
+    "added": 1796444036.101204
+  },
+  "tile-planner-pro-app-foss-release-signed.apk": {
+    "hash": "d8b083b3a931660d694ece5f2e35fdb9e10a090141cf8ddbacf7a2a698bd6e3f",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "app.tileplanner.pro.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "app.tileplanner.pro",
+    "versionCode": 1,
+    "name": "Tile Planner Pro",
+    "versionName": "1.0.0",
+    "minSdkVersion": 23,
+    "targetSdkVersion": 35,
+    "sig": "61f6869818866d072d71404d02ae9ca2",
+    "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
+    "size": 1386452,
+    "apkName": "tile-planner-pro-app-foss-release-signed.apk",
+    "added": 1796444067.25052
   }
 }
