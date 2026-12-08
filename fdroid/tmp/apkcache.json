@@ -1354,7 +1354,7 @@
     "added": 1796416567.0
   },
   "sub-radar-app-foss-release-signed.apk": {
-    "hash": "b9f031d1a9a3b1e540d9dbc3af2c98a4e14410b723d936f2e46fefa3b01b2dea",
+    "hash": "4c554b04473b7086a5b7e765ba5df63e46f4ce976a7698a7acbed0e1ede808ad",
     "hashType": "sha256",
     "uses-permission": [
       [
@@ -1388,9 +1388,9 @@
     "icons": {},
     "antiFeatures": {},
     "packageName": "io.appfactory.subradar",
-    "versionCode": 10001,
+    "versionCode": 10002,
     "name": "SubRadar",
-    "versionName": "1.0.1",
+    "versionName": "1.0.2",
     "minSdkVersion": 26,
     "targetSdkVersion": 36,
     "nativecode": [
@@ -1401,7 +1401,7 @@
     ],
     "sig": "61f6869818866d072d71404d02ae9ca2",
     "signer": "d3768a6cc75d694cabccc45f12454954d7696e9762fe416c389cf7c5ed13c42b",
-    "size": 2979725,
+    "size": 2952250,
     "apkName": "sub-radar-app-foss-release-signed.apk",
     "added": 1796416568.0
   },
