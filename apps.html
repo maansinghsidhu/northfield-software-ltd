@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>33 Offline Android Apps — Northfield Software Ltd</title>
   <meta name="description" content="Explore 33 privacy-first, offline Android applications in 13 languages developed by NORTHFIELD SOFTWARE LTD for Google Play and open-source distribution." />
-  <link rel="canonical" href="https://maansinghsidhu.github.io/northfield-software-ltd/apps.html" />
+  <link rel="canonical" href="https://northfieldsoftware.co.uk/apps.html" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -501,32 +501,6 @@
     </div>
   </footer>
   <script src="script.js"></script>
-  <script>
-    (function() {
-      const buttons = document.querySelectorAll('.filter-btn');
-      const search = document.getElementById('appSearch');
-      const items = document.querySelectorAll('.app-item');
-      let activeCluster = 'All';
-      function apply() {
-        const q = (search.value || '').trim().toLowerCase();
-        items.forEach(el => {
-          const matchCluster = activeCluster === 'All' || el.dataset.cluster === activeCluster;
-          const matchText = !q || el.dataset.search.includes(q);
-          el.style.display = (matchCluster && matchText) ? '' : 'none';
-        });
-      }
-      buttons.forEach(btn => {
-        btn.addEventListener('click', () => {
-          activeCluster = btn.dataset.cluster;
-          buttons.forEach(b => {
-            b.classList.toggle('btn-primary', b === btn);
-            b.classList.toggle('btn-secondary', b !== btn);
-          });
-          apply();
-        });
-      });
-      search.addEventListener('input', apply);
-    })();
-  </script>
+  
 </body>
 </html>

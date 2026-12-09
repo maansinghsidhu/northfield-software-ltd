@@ -49,3 +49,30 @@
     items.forEach((el) => el.classList.add("is-visible"));
   }
 })();
+
+// Apps directory filter & search
+(function() {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const search = document.getElementById('appSearch');
+      const items = document.querySelectorAll('.app-item');
+      let activeCluster = 'All';
+      function apply() {
+        const q = (search.value || '').trim().toLowerCase();
+        items.forEach(el => {
+          const matchCluster = activeCluster === 'All' || el.dataset.cluster === activeCluster;
+          const matchText = !q || el.dataset.search.includes(q);
+          el.style.display = (matchCluster && matchText) ? '' : 'none';
+        });
+      }
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCluster = btn.dataset.cluster;
+          buttons.forEach(b => {
+            b.classList.toggle('btn-primary', b === btn);
+            b.classList.toggle('btn-secondary', b !== btn);
+          });
+          apply();
+        });
+      });
+      search.addEventListener('input', apply);
+    })();
